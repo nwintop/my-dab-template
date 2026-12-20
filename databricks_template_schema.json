@@ -1,0 +1,14 @@
+{
+  "welcome_message": "Creating a bundle from my custom template",
+  "properties": {
+    "project_name": {
+      "type": "string",
+      "default": "my_bundle",
+      "description": "What is the name of the bundle you want to create?",
+      "pattern": "^[A-Za-z0-9_]{3,}$",
+      "pattern_match_failure_message": "Use at least 3 letters, digits or underscores.",
+      "order": 1
+    }
+  },
+  "success_message": "\nYour bundle '{{.project_name}}' has been created."
+}
